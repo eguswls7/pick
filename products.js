@@ -14,5 +14,6 @@ window.PRODUCTS = [
   { no: "012", name: "퍼스트리빙 스텐 싱크 배수구 거름망 대형 2개", desc: "스테인리스 대형 2개", img: "012.jpg", url: "https://link.coupang.com/a/jxP1bxnKhw" },
   { no: "013", name: "로렌드 흡착식 무타공 욕실선반", desc: "흡착식, 구멍 안 뚫고 부착", img: "013.jpg", url: "https://link.coupang.com/a/jxPSsZavIa" },
   { no: "014", name: "유한락스 멀티액션 곰팡이 제거제 510ml 3개", desc: "510ml 3개", img: "014.jpg", url: "https://link.coupang.com/a/jxPTaJheMe" },
-  { no: "015", name: "코멧 다용도 3in1 틈새 청소솔", desc: "3in1 다용도 틈새솔", img: "015.jpg", url: "https://link.coupang.com/a/jxPQ3QBa2e" }
+  { no: "015", name: "코멧 다용도 3in1 틈새 청소솔", desc: "3in1 다용도 틈새솔", img: "015.jpg", url: "https://link.coupang.com/a/jxPQ3QBa2e" },
+  { no: "016", name: "해피데이 따뜻해 포켓용 핫팩 100g, 20개", desc: "20개입, 옷 위에서 사용", img: "016.jpg", url: "https://link.coupang.com/a/jxRCWlewcC" }
 ];
